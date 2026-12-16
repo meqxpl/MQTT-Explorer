@@ -1,5 +1,8 @@
 # MQTT Explorer
 
+Download latest version from Releases:       
+https://github.com/mqtre/MQTT-Explorer/releases/tag/v0.4.0
+
 ## Introduction
 
 MQTT-Explorer is a graphical MQTT client designed for monitoring, inspecting, and managing MQTT messages in Internet of Things (IoT) environments. It provides a visual interface for connecting to MQTT brokers, browsing topic hierarchies, publishing messages, and analyzing incoming data in real time. The application is useful for IoT developers, system administrators, automation engineers, and network specialists who need to troubleshoot MQTT communication and inspect message traffic without relying exclusively on command-line tools.
@@ -16,7 +19,7 @@ To start using MQTT-Explorer, create a broker connection by specifying the serve
 
 Configure the client ID, username, and password if authentication is required. The client ID identifies the MQTT client to the broker and should be unique when multiple instances connect simultaneously. For secure deployments, enable TLS and configure certificate options according to the broker's security requirements. Verify that the broker certificate is trusted and that the connection hostname matches the certificate identity.
 
-After establishing a connection, MQTT-Explorer displays the available topic structure based on received messages and active subscriptions. MQTT topics use hierarchical names separated by forward slashes. For example, `factory/line1/temperature` can represent a temperature sensor on a production line. Expand topic branches to inspect individual devices and their published data.
+After establishing a connection, MQTT-Explorer displays the available topic structure based on received messages and active subscriptions. MQTT topics use hierarchical names separated by forward slashes. For example, `factory/line1/temperature` can represent a temperature sensor on a production line. Expand topic branches to inspect individual devices and their published data
 
 Subscription settings determine which messages the client receives. MQTT supports wildcard characters: `+` matches a single topic level, while `#` matches multiple levels. For example, `factory/+/temperature` subscribes to temperature topics across factory sections. Use broader subscriptions carefully because they may generate substantial message traffic.
 
